@@ -44,4 +44,4 @@ The text data was not loaded in the correct way, so I read a little on the Inter
 # Conclusion
 We learned the use of Colab and GitHub and basic Text Analysis.
 
-## [Youtube Link](#)
+## [Youtube Link](https://youtu.be/axFOcnGnLLE)
