@@ -26,7 +26,7 @@ NLP Tasks:
 ## Task 2: Named entity recognizer (NER)
 
 ### Code
-![](https://github.com/akkipant/CS5560-Knowledge_Discovery_and_Management/blob/main/ICP-2/Documentation/task2Code.png?raw=true)
+![](https://github.com/akkipant/CS5560-Knowledge_Discovery_and_Management/blob/main/ICP-2/Documentation/task2.png?raw=true)
 
 ### Explanation
 * Using Spacy to process the sentence.
