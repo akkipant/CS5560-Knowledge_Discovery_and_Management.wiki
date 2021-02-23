@@ -5,6 +5,8 @@ In this ICP we learned how to perform TFIDF and Spark Programming.
 
 ## Task 1.a) Find out the top10 TF-IDF words for the above input.
 
+![](https://github.com/akkipant/CS5560-Knowledge_Discovery_and_Management/blob/main/ICP-5/Documentation/task1a.png?raw=true)
+
 * Imported the text documents
 * Removed stopWords.
 * Using tfidfVectorizer for finding the score.
@@ -13,6 +15,8 @@ In this ICP we learned how to perform TFIDF and Spark Programming.
 
 
 ## Task 2.b) Find out the top10 TF-IDF words for the lemmatized input.
+
+![](https://github.com/akkipant/CS5560-Knowledge_Discovery_and_Management/blob/main/ICP-5/Documentation/task1b.png?raw=true)
 
 * Imported the text documents
 * Removed stopWords.
@@ -23,6 +27,8 @@ In this ICP we learned how to perform TFIDF and Spark Programming.
 
 
 ## Task 2.c) Find out the top10TF-IDF words for the n-gram based input.
+
+![](https://github.com/akkipant/CS5560-Knowledge_Discovery_and_Management/blob/main/ICP-5/Documentation/task1c.png?raw=true)
 
 * Imported the text documents
 * Removed stopWords.
@@ -37,6 +43,8 @@ In this ICP we learned how to perform TFIDF and Spark Programming.
 
 ## Task 2.a) Try without NLP
 
+![](https://github.com/akkipant/CS5560-Knowledge_Discovery_and_Management/blob/main/ICP-5/Documentation/task2a.png?raw=true)
+
 * Imported the text document as spark textfile
 * Removed all special characters from the text document
 * Using HashingTF for finding the termFrequency
@@ -45,6 +53,8 @@ In this ICP we learned how to perform TFIDF and Spark Programming.
 
 
 ## Task 2.b) Try with Lemmatization
+
+![](https://github.com/akkipant/CS5560-Knowledge_Discovery_and_Management/blob/main/ICP-5/Documentation/task2b.png?raw=true)
 
 * Creating a Spark environment
 * Imported the text document using SparkContext
@@ -55,6 +65,8 @@ In this ICP we learned how to perform TFIDF and Spark Programming.
 
 
 ## Task 2.c) Try with NGrams
+
+![](https://github.com/akkipant/CS5560-Knowledge_Discovery_and_Management/blob/main/ICP-5/Documentation/task2c.png?raw=true)
 
 * Removed all special characters and stop words.
 * Created n-grams using vectorizer and printed all features
