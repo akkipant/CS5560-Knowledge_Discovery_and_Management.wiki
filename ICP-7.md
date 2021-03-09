@@ -15,8 +15,13 @@ After that, we can run queries to find whatever we are looking for using SPARQL 
 We can also visualize our ontology like a graph using the webVOWL by just uploading the .owl file.
 
 # Screenshots
+## Entities
 ![](https://github.com/akkipant/CS5560-Knowledge_Discovery_and_Management/blob/main/ICP-7/Documentation/classes.png?raw=true)
+
+## Predicates
 ![](https://github.com/akkipant/CS5560-Knowledge_Discovery_and_Management/blob/main/ICP-7/Documentation/dataProperties.png?raw=true)
+
+## Triplets
 ![](https://github.com/akkipant/CS5560-Knowledge_Discovery_and_Management/blob/main/ICP-7/Documentation/individuals.png?raw=true)
 ![](https://github.com/akkipant/CS5560-Knowledge_Discovery_and_Management/blob/main/ICP-7/Documentation/objectProperties.png?raw=true)
 ![](https://github.com/akkipant/CS5560-Knowledge_Discovery_and_Management/blob/main/ICP-7/Documentation/SPARQL.png?raw=true)
