@@ -81,4 +81,4 @@ None
 # Conclusion
 We learned how to different hyperparameter affect the training of the model.
 
-## [Youtube Link]()
+## [Youtube Link](https://youtu.be/-AYB01rRHGg)
